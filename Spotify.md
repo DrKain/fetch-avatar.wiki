@@ -1,6 +1,7 @@
 ### OAuth Token
 
-Easiest way to get a Spotify token is through the developer console.
+Easiest way to get a Spotify token is through the developer console.  
+Note: This token will expire after 1 hour. Visit [this](https://developer.spotify.com/documentation/general/guides/authorization-guide/) page for information on refreshing the token.  
 
 1. Visit [this](https://developer.spotify.com/console/get-users-profile/?user_id=hpox7s5zt397lu11zh3uk5dbv) page.  
 2. Click "Get Token"  
