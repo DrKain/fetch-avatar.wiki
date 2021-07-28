@@ -7,6 +7,16 @@ Easiest way to get a Spotify token is through the developer console.
 3. Click "Request Token"  
 4. Copy token from input box
 
+### Example  
+   
+```ts
+import { avatar, config } from 'fetch-avatar';
+
+config.set('spotify', 'spotify token here');
+avatar.spotify('hpox7s5zt397lu11zh3uk5dbv').then(console.log);
+```
+  
+
 ### User ID
 
 Your User ID can be found when you open your Spotify profile, the URL will be something like:  
